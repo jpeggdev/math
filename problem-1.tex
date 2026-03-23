@@ -1,0 +1,40 @@
+problem:
+
+Let $p$ be a prime and let $\mathbb{F}_p$ denote the finite field with $p$ elements. For a polynomial $f(x) = x^2 + c$ with $c \in \mathbb{F}_p$,
+define the iteration graph $G_f$ as the directed graph on vertex set $\mathbb{F}_p$ where each vertex $x$ has a single outgoing edge to $f(x)$. Let
+$L(f, p)$ denote the length of the longest cycle in $G_f$.
+
+Does there exist an absolute constant $c > 0$ such that
+
+$$L(f, p) \leq p^{1 - c}$$
+
+for all primes $p$ sufficiently large and all $c \in \mathbb{F}_p$?
+
+Why is it a "good" problem:
+
+Profound Insight and Foresight. This problem strikes at the heart of a fundamental tension in arithmetic dynamics: to what extent does the algebraic
+  structure of a polynomial constrain its long-term dynamical behavior over finite fields? Since $f(x) = x^2 + c$ is generically 2-to-1, its
+iteration graph has a characteristic "rho" shape — tails feeding into cycles. Heuristically, if $f$ behaved like a random map on a set of size $p$,
+the expected longest cycle would have length $O(\sqrt{p})$, suggesting $c = 1/2$ should be achievable. Yet proving any power-saving bound (any $c >
+0$ whatsoever) over the trivial bound of $p$ remains open. A resolution would reveal whether polynomial maps over finite fields are "pseudorandom"
+in a dynamically meaningful sense, with consequences reaching into the foundations of arithmetic geometry and the theory of dynamical Galois
+representations.
+
+Bridge Between Different Fields. The problem sits at a crossroads of at least four domains:
+- Arithmetic dynamics: the iteration of morphisms on algebraic varieties over number-theoretic ground fields;
+- Analytic number theory: bounding cycle lengths relates to exponential sum estimates and the distribution of orbits modulo $p$, and conditional
+results can be obtained under the Generalized Riemann Hypothesis;
+- Algebraic geometry: the periodic points of $f$ of period $n$ correspond to solutions of $f^{\circ n}(x) = x$, a polynomial equation of degree
+$2^n$, and understanding their $\mathbb{F}_p$-rational structure invokes the Weil conjectures and étale cohomology;
+- Cryptography and computer science: Pollard's rho algorithm for integer factorization relies precisely on the assumption that such iteration graphs
+  behave like random maps, so rigorous cycle-length bounds would place this foundational algorithm on firmer theoretical ground.
+
+Any proof of the bound would almost certainly require synthesizing tools from multiple areas — likely a combination of algebraic-geometric bounds on
+  rational points of dynamical modular curves, analytic estimates on character sums twisted by dynamical data, and combinatorial arguments about
+functional graph structure.
+
+Extreme Simplicity. The problem can be explained to anyone who understands squaring and modular arithmetic: start with a number, repeatedly square
+and add a constant modulo a prime, and ask how long it takes before the sequence repeats — and whether this recurrence time is always substantially
+shorter than the prime itself. The statement requires no machinery beyond the definition of a polynomial and the concept of a cycle. Yet this
+elementary formulation conceals a problem of remarkable depth that has resisted all current methods in arithmetic dynamics, analytic number theory,
+and algebraic geometry.
